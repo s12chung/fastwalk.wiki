@@ -16,4 +16,4 @@ git tag $1
 git push --tags
 ```
 
-Feel free to make a PR for upstream changes.
+Feel free to create an issue to update, as PRs probably don't work with tags and having my own branch can be a bit messy.

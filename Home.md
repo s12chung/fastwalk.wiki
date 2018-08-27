@@ -1,3 +1,7 @@
+The official faster walk implementation, which might be in Go 2.0. See https://github.com/golang/go/issues/16399.
+
+Right now it's [internal](https://stackoverflow.com/questions/41060764/golang-disable-use-of-internal-package-not-allowed), but I don't want to learn another person's API, so I extracted it.
+
 Here's the update script as `update.sh v1.0.the_next_number`:
 
 ```bash
